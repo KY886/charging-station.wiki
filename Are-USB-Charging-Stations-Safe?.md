@@ -1,3 +1,5 @@
+[https://www.alxum.com/blogs/news/are-usb-charging-stations-safe](https://www.alxum.com/blogs/news/are-usb-charging-stations-safe)
+
 With more and more devices need to be charged, and family getting big, it always happen that misplacing the charging cords and adapters, you always have to hunt around the house to find them. You'd see what's a charging station, but dare not try, are USB Charging Stations Safe? It's been a important question.
 ![Are USB Charging Stations Safe?](https://cdn.shopify.com/s/files/1/0056/9537/3423/articles/Are_USB_Charging_Stations_Safe_1_500x.jpg?v=1596005343)
 
